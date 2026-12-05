@@ -1,4 +1,5 @@
 # Paper Review Assistant
+Live demo: https://paper-review-assistant.streamlit.app/
 
 An LLM based tool that reviews academic papers automatically, paragraph by paragraph.
 
