@@ -1,5 +1,5 @@
 <div align="center">
-# Paper Review Assistant
+<h1>Paper Review Assistant</h1>
 
 **Reviews academic papers paragraph by paragraph, with a prompt you can edit for each paragraph.**
 
