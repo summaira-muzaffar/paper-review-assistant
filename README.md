@@ -1,4 +1,14 @@
+<div align="center">
 # Paper Review Assistant
+
+**Reviews academic papers paragraph by paragraph, with a prompt you can edit for each paragraph.**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/) [![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-0E1117?logo=streamlit&logoColor=white)](https://paper-review-assistant.streamlit.app/)
+
+[Features](#features) · [Quick Start](#how-to-run-it) · [Live Demo](https://paper-review-assistant.streamlit.app/) · [Screenshots](#screenshots) · [How it works](#how-it-works)
+
+![App home](screenshots/app_home.png)
+</div>
 
 Live demo: https://paper-review-assistant.streamlit.app/
 
@@ -15,6 +25,17 @@ An LLM based tool that reviews academic papers automatically, paragraph by parag
 - Every paragraph has its own editable prompt.
 - All results combine into one final report with an overall summary.
 - The report downloads as a DOCX file.
+
+## How it works
+
+![Architecture](architecture.svg)
+
+- Upload a paper as a PDF, up to 5 MB, in the Streamlit app.
+- The tool extracts the text page by page, then splits it into sections and paragraphs.
+- A large language model, which is a model trained to read and write text, reviews each paragraph.
+- Every paragraph has its own editable prompt, so you can change what the model looks for.
+- Each review gives strengths, and issues with severity, explanation, and a suggested fix.
+- All results combine into one final report, which downloads as a DOCX file.
 
 ## Why this project exists
 
